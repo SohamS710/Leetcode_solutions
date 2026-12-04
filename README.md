@@ -45,6 +45,7 @@ SQL
 | [0088-merge-sorted-array](https://github.com/SohamS710/Leetcode_solutions/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/SohamS710/Leetcode_solutions/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/SohamS710/Leetcode_solutions/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/SohamS710/Leetcode_solutions/tree/master/0169-majority-element) |
 | [0435-non-overlapping-intervals](https://github.com/SohamS710/Leetcode_solutions/tree/master/0435-non-overlapping-intervals) |
 | [0646-maximum-length-of-pair-chain](https://github.com/SohamS710/Leetcode_solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [1288-remove-covered-intervals](https://github.com/SohamS710/Leetcode_solutions/tree/master/1288-remove-covered-intervals) |
@@ -73,6 +74,7 @@ SQL
 | [0088-merge-sorted-array](https://github.com/SohamS710/Leetcode_solutions/tree/master/0088-merge-sorted-array) |
 | [0130-surrounded-regions](https://github.com/SohamS710/Leetcode_solutions/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/SohamS710/Leetcode_solutions/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/SohamS710/Leetcode_solutions/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/SohamS710/Leetcode_solutions/tree/master/0200-number-of-islands) |
 | [0283-move-zeroes](https://github.com/SohamS710/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0435-non-overlapping-intervals](https://github.com/SohamS710/Leetcode_solutions/tree/master/0435-non-overlapping-intervals) |
@@ -138,6 +140,7 @@ SQL
 | [0141-linked-list-cycle](https://github.com/SohamS710/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/SohamS710/Leetcode_solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/SohamS710/Leetcode_solutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/SohamS710/Leetcode_solutions/tree/master/0169-majority-element) |
 | [1039-find-the-town-judge](https://github.com/SohamS710/Leetcode_solutions/tree/master/1039-find-the-town-judge) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/SohamS710/Leetcode_solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/SohamS710/Leetcode_solutions/tree/master/1189-maximum-number-of-balloons) |
@@ -176,6 +179,7 @@ SQL
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/SohamS710/Leetcode_solutions/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/SohamS710/Leetcode_solutions/tree/master/0169-majority-element) |
 | [1382-balance-a-binary-search-tree](https://github.com/SohamS710/Leetcode_solutions/tree/master/1382-balance-a-binary-search-tree) |
 ## Merge Sort
 |  |
@@ -420,6 +424,7 @@ SQL
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/SohamS710/Leetcode_solutions/tree/master/0169-majority-element) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/SohamS710/Leetcode_solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/SohamS710/Leetcode_solutions/tree/master/1189-maximum-number-of-balloons) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/SohamS710/Leetcode_solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -546,4 +551,8 @@ SQL
 |  |
 | ------- |
 | [0943-find-the-shortest-superstring](https://github.com/SohamS710/Leetcode_solutions/tree/master/0943-find-the-shortest-superstring) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/SohamS710/Leetcode_solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
