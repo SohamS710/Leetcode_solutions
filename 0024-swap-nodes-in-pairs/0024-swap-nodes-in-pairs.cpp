@@ -11,31 +11,20 @@
 class Solution {
 public:
     ListNode* swapPairs(ListNode* head) {
-        if (head == NULL || head->next == NULL) {
-            return head;
-        }
-        ListNode* first = head;
-        ListNode* sec = head->next;
-        ListNode* prev = NULL;
+        if (!head || !head->next) return head;
 
-        while (first != NULL && sec != NULL) {
-            ListNode* third = sec->next;
-            sec->next = first;
-            first->next = third;
+        ListNode* dummy = new ListNode();
+        ListNode* prev = dummy;
+        ListNode* curr = head;
 
-            if (prev != NULL) {
-                prev->next = sec;
-            } else {
-                head = sec;
-            }
-            prev = first;
-            first = third;
-            if (third != NULL) {
-                sec = third->next;
-            } else {
-                sec = NULL;
-            }
+        while (curr && curr->next ) {
+            prev->next = curr->next;
+            curr->next = prev->next->next;
+            prev->next->next = curr;
+
+            prev = curr;
+            curr = curr->next;
         }
-        return head;
+        return dummy->next;
     }
 };
