@@ -77,6 +77,7 @@ SQL
 | [0283-move-zeroes](https://github.com/SohamS710/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0435-non-overlapping-intervals](https://github.com/SohamS710/Leetcode_solutions/tree/master/0435-non-overlapping-intervals) |
 | [0485-max-consecutive-ones](https://github.com/SohamS710/Leetcode_solutions/tree/master/0485-max-consecutive-ones) |
+| [0643-maximum-average-subarray-i](https://github.com/SohamS710/Leetcode_solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0646-maximum-length-of-pair-chain](https://github.com/SohamS710/Leetcode_solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0704-binary-search](https://github.com/SohamS710/Leetcode_solutions/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/SohamS710/Leetcode_solutions/tree/master/0733-flood-fill) |
@@ -478,6 +479,7 @@ SQL
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SohamS710/Leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0643-maximum-average-subarray-i](https://github.com/SohamS710/Leetcode_solutions/tree/master/0643-maximum-average-subarray-i) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/SohamS710/Leetcode_solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Graph Theory
 |  |
