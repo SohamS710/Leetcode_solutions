@@ -519,6 +519,7 @@ SQL
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/SohamS710/Leetcode_solutions/tree/master/0200-number-of-islands) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/SohamS710/Leetcode_solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/SohamS710/Leetcode_solutions/tree/master/2685-count-the-number-of-complete-components) |
 ## Number Theory
