@@ -73,6 +73,7 @@ SQL
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SohamS710/Leetcode_solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SohamS710/Leetcode_solutions/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/SohamS710/Leetcode_solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0066-plus-one](https://github.com/SohamS710/Leetcode_solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/SohamS710/Leetcode_solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/SohamS710/Leetcode_solutions/tree/master/0088-merge-sorted-array) |
 | [0130-surrounded-regions](https://github.com/SohamS710/Leetcode_solutions/tree/master/0130-surrounded-regions) |
@@ -174,6 +175,7 @@ SQL
 | [0002-add-two-numbers](https://github.com/SohamS710/Leetcode_solutions/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/SohamS710/Leetcode_solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/SohamS710/Leetcode_solutions/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/SohamS710/Leetcode_solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/SohamS710/Leetcode_solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/SohamS710/Leetcode_solutions/tree/master/0069-sqrtx) |
 | [0509-fibonacci-number](https://github.com/SohamS710/Leetcode_solutions/tree/master/0509-fibonacci-number) |
